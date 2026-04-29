@@ -1,0 +1,17 @@
+{
+  "name": "agrovision",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @agrovision/backend\" \"npm run dev --workspace @agrovision/frontend\"",
+    "build": "npm run build --workspace @agrovision/backend && npm run build --workspace @agrovision/frontend",
+    "start": "npm run start --workspace @agrovision/backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

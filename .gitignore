@@ -1,0 +1,8 @@
+node_modules
+dist
+.angular
+.env
+coverage
+*.log
+apps/backend/logs
+apps/frontend/.angular

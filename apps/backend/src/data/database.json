@@ -1,0 +1,296 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Aarav Sharma",
+      "email": "admin@agrovision.app",
+      "passwordHash": "$2b$10$3csb9rVmR4T.wiQrWmib1OyqAEnK5exjX2LsrttRm143G0f2IRLfm",
+      "role": "admin"
+    },
+    {
+      "id": "usr_farmer",
+      "name": "Meera Patil",
+      "email": "farmer@agrovision.app",
+      "passwordHash": "$2b$10$3csb9rVmR4T.wiQrWmib1OyqAEnK5exjX2LsrttRm143G0f2IRLfm",
+      "role": "farmer"
+    },
+    {
+      "id": "usr_supplier",
+      "name": "Rohan Logistics",
+      "email": "supplier@agrovision.app",
+      "passwordHash": "$2b$10$3csb9rVmR4T.wiQrWmib1OyqAEnK5exjX2LsrttRm143G0f2IRLfm",
+      "role": "supplier"
+    },
+    {
+      "id": "usr_1ab71586",
+      "name": "juily",
+      "email": "bagatejuily15@gmail.com",
+      "passwordHash": "$2b$10$v9fz8baUCtGLkrw4K4kRqOPV9viB5pC/He0UxYuCqyJEAwbwAKZPS",
+      "role": "farmer"
+    },
+    {
+      "id": "usr_67746408",
+      "name": "juily",
+      "email": "juilyyb01@gmail.com",
+      "passwordHash": "$2b$10$6p9WDdfl54ZcBEgDFMJ88eS07M3LwEkSuWo8Sdl/T3L4OeR.zJN8m",
+      "role": "farmer"
+    }
+  ],
+  "farms": [
+    {
+      "id": "farm_001",
+      "ownerId": "usr_farmer",
+      "name": "Sunrise Fields",
+      "cropType": "Wheat",
+      "soilType": "Loamy",
+      "landSize": 18,
+      "location": {
+        "lat": 19.9975,
+        "lng": 73.7898,
+        "region": "Nashik, Maharashtra"
+      },
+      "historicalPerformance": [
+        {
+          "season": "Kharif 2024",
+          "yieldTons": 45,
+          "profit": 220000
+        },
+        {
+          "season": "Rabi 2025",
+          "yieldTons": 51,
+          "profit": 268000
+        }
+      ]
+    },
+    {
+      "id": "farm_002",
+      "ownerId": "usr_farmer",
+      "name": "Green Valley Plot",
+      "cropType": "Tomato",
+      "soilType": "Clay Loam",
+      "landSize": 9,
+      "location": {
+        "lat": 20.0021,
+        "lng": 73.8121,
+        "region": "Nashik, Maharashtra"
+      },
+      "historicalPerformance": [
+        {
+          "season": "Summer 2024",
+          "yieldTons": 22,
+          "profit": 182000
+        },
+        {
+          "season": "Winter 2025",
+          "yieldTons": 19,
+          "profit": 161000
+        }
+      ]
+    },
+    {
+      "id": "farm_1c5541d6",
+      "ownerId": "usr_farmer",
+      "name": "River Bend Farm",
+      "cropType": "Maize",
+      "soilType": "Sandy Loam",
+      "landSize": 12,
+      "location": {
+        "lat": 20.11,
+        "lng": 73.91,
+        "region": "Nashik"
+      },
+      "historicalPerformance": [
+        {
+          "season": "Season 2026",
+          "yieldTons": 0,
+          "profit": 0
+        }
+      ]
+    }
+  ],
+  "shipments": [
+    {
+      "id": "shp_001",
+      "crop": "Wheat",
+      "from": "Sunrise Fields",
+      "to": "Nashik Warehouse",
+      "status": "In Transit",
+      "eta": "2026-04-12T15:00:00Z",
+      "coordinates": [
+        19.9975,
+        73.7898
+      ],
+      "vehicleId": "MH15AX9081"
+    },
+    {
+      "id": "shp_002",
+      "crop": "Tomato",
+      "from": "Green Valley Plot",
+      "to": "Mumbai Market",
+      "status": "Delayed",
+      "eta": "2026-04-13T10:30:00Z",
+      "coordinates": [
+        19.4125,
+        72.8213
+      ],
+      "vehicleId": "MH04CK2139"
+    },
+    {
+      "id": "shp_80cd69be",
+      "crop": "Maize",
+      "from": "River Bend Farm",
+      "to": "Pune Market",
+      "status": "In Transit",
+      "eta": "2026-04-22T10:00",
+      "coordinates": [
+        20.11,
+        73.91
+      ],
+      "vehicleId": "MH12AB1234",
+      "farmerName": "Meera Patil",
+      "weight": "5 tons",
+      "distance": "120 km",
+      "createdAt": "2026-04-21T09:47:50.701Z"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv_001",
+      "crop": "Wheat",
+      "quantityTons": 12.5,
+      "warehouse": "Nashik Warehouse",
+      "quality": "A"
+    },
+    {
+      "id": "inv_002",
+      "crop": "Tomato",
+      "quantityTons": 4.8,
+      "warehouse": "Mumbai Cold Storage",
+      "quality": "B+"
+    },
+    {
+      "id": "inv_934a3df5",
+      "crop": "Onion",
+      "quantityTons": 6.5,
+      "warehouse": "Pune Warehouse",
+      "quality": "A",
+      "updatedAt": "2026-04-21T09:48:06.057Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt_001",
+      "type": "weather",
+      "severity": "high",
+      "title": "Heat stress risk rising",
+      "description": "Expected daytime temperatures above 35 C may impact wheat flowering."
+    },
+    {
+      "id": "alt_002",
+      "type": "market",
+      "severity": "medium",
+      "title": "Tomato prices softening",
+      "description": "Regional wholesale prices dropped 4.1 percent in the last 48 hours."
+    }
+  ],
+  "sessions": [
+    {
+      "id": "a21b70bf-98d8-4b41-ad00-2c7dcffa0e87",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "bb383c17-77de-4e7f-96d0-a7f150b5e15c",
+      "createdAt": "2026-04-12T13:39:20.358Z",
+      "lastRefreshedAt": "2026-04-12T14:30:28.857Z"
+    },
+    {
+      "id": "9039ce56-98aa-495c-a055-a176e336bfae",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "388796f3-9962-4955-95d2-d6a0cc077d63",
+      "createdAt": "2026-04-12T15:15:07.271Z",
+      "lastRefreshedAt": "2026-04-12T15:15:07.271Z"
+    },
+    {
+      "id": "b6895626-2305-48a3-8115-7bf60f6dd152",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "abff90c1-964f-4e4c-9fb6-28c8a783b004",
+      "createdAt": "2026-04-21T08:57:50.494Z",
+      "lastRefreshedAt": "2026-04-21T10:04:10.746Z"
+    },
+    {
+      "id": "34a8d1f7-434a-48bc-8e4b-f42535d9a054",
+      "userId": "usr_farmer",
+      "refreshTokenId": "8033d46c-e1d7-45a4-bba5-af2ff4a377d0",
+      "createdAt": "2026-04-21T09:47:02.746Z",
+      "lastRefreshedAt": "2026-04-21T09:47:02.746Z"
+    },
+    {
+      "id": "6c85e63f-b7c6-4c52-a6ae-f612d36147ac",
+      "userId": "usr_farmer",
+      "refreshTokenId": "9aa312be-0732-4563-9edb-02a8552b1349",
+      "createdAt": "2026-04-21T09:47:19.660Z",
+      "lastRefreshedAt": "2026-04-21T09:47:19.660Z"
+    },
+    {
+      "id": "cbb05d7e-5d88-45bc-bb32-b3f3aba82c98",
+      "userId": "usr_farmer",
+      "refreshTokenId": "65749c3a-0a47-4b79-8302-8a4d6858c75b",
+      "createdAt": "2026-04-21T09:47:19.957Z",
+      "lastRefreshedAt": "2026-04-21T09:47:19.957Z"
+    },
+    {
+      "id": "31f4bdc1-a1ad-4f96-b3d1-94e5cb8bc6a7",
+      "userId": "usr_farmer",
+      "refreshTokenId": "5f45ebf0-9f43-41de-ab2f-306890843b82",
+      "createdAt": "2026-04-21T09:47:19.959Z",
+      "lastRefreshedAt": "2026-04-21T09:47:19.959Z"
+    },
+    {
+      "id": "0ee8ad72-d85f-4ba1-bbab-91715b58622a",
+      "userId": "usr_farmer",
+      "refreshTokenId": "fbf29c3d-ca6e-49c2-a65a-f003757f3ce1",
+      "createdAt": "2026-04-21T09:47:50.274Z",
+      "lastRefreshedAt": "2026-04-21T09:47:50.274Z"
+    },
+    {
+      "id": "00d31454-8520-4295-9e40-6830dc0e91b5",
+      "userId": "usr_farmer",
+      "refreshTokenId": "359d28cb-9ef3-4239-a62e-8c08643742e1",
+      "createdAt": "2026-04-21T09:47:50.600Z",
+      "lastRefreshedAt": "2026-04-21T09:47:50.600Z"
+    },
+    {
+      "id": "72f85801-6cdc-41e6-9e35-545f084944fc",
+      "userId": "usr_farmer",
+      "refreshTokenId": "204a3c3e-936c-4c71-8ca1-971caaed1670",
+      "createdAt": "2026-04-21T09:47:50.647Z",
+      "lastRefreshedAt": "2026-04-21T09:47:50.647Z"
+    },
+    {
+      "id": "2efad3bc-831b-4bca-805a-dbdcdf39a1a0",
+      "userId": "usr_farmer",
+      "refreshTokenId": "e83827cd-b194-4c7b-a3a8-d985929f5231",
+      "createdAt": "2026-04-21T09:48:05.858Z",
+      "lastRefreshedAt": "2026-04-21T09:48:05.858Z"
+    },
+    {
+      "id": "91ff5e17-4560-43ce-9069-a4ea2b52d063",
+      "userId": "usr_farmer",
+      "refreshTokenId": "f8f892b5-1520-43de-9d50-258f9512ab84",
+      "createdAt": "2026-04-21T09:48:05.956Z",
+      "lastRefreshedAt": "2026-04-21T09:48:05.956Z"
+    },
+    {
+      "id": "230fb683-b826-4b61-a571-ef556ec5c0c8",
+      "userId": "usr_farmer",
+      "refreshTokenId": "0407625b-d7c2-4b82-bbfa-3a66cfb7cd8a",
+      "createdAt": "2026-04-21T09:48:06.006Z",
+      "lastRefreshedAt": "2026-04-21T09:48:06.006Z"
+    },
+    {
+      "id": "1ab70ba7-633e-47d5-9292-8778fe93e367",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "1019c0cb-4096-48fc-9c96-f97049f26acf",
+      "createdAt": "2026-04-21T11:52:32.548Z",
+      "lastRefreshedAt": "2026-04-21T11:52:32.548Z"
+    }
+  ]
+}
