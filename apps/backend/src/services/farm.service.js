@@ -33,6 +33,38 @@ export const createFarm = (user, payload) => {
   return farm;
 };
 
+export const updateFarm = (user, farmId, payload) => {
+  const existing = store.farms.find((item) => item.id === farmId);
+  if (!existing) {
+    throw new ApiError(404, 'Farm not found');
+  }
+
+  if (user.role !== 'admin' && existing.ownerId !== user.id) {
+    throw new ApiError(403, 'You are not allowed to update this farm');
+  }
+
+  db.replace('farms', (farms) =>
+    farms.map((farm) =>
+      farm.id === farmId
+        ? {
+            ...farm,
+            name: payload.name.trim(),
+            cropType: payload.cropType.trim(),
+            soilType: payload.soilType.trim(),
+            landSize: Number(payload.landSize),
+            location: {
+              lat: Number(payload.lat),
+              lng: Number(payload.lng),
+              region: payload.region.trim()
+            }
+          }
+        : farm
+    )
+  );
+
+  return store.farms.find((item) => item.id === farmId);
+};
+
 export const deleteFarm = (user, farmId) => {
   const farm = store.farms.find((item) => item.id === farmId);
   if (!farm) {

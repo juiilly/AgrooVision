@@ -34,6 +34,20 @@
       "email": "juilyyb01@gmail.com",
       "passwordHash": "$2b$10$6p9WDdfl54ZcBEgDFMJ88eS07M3LwEkSuWo8Sdl/T3L4OeR.zJN8m",
       "role": "farmer"
+    },
+    {
+      "id": "usr_33588905",
+      "name": "Rohan Singh",
+      "email": "mr.singh1831@gmail.com",
+      "passwordHash": "$2b$10$tuHHEFYlIxgCEfkpNO4dIOPiPFGG0MDwMN6tYI87MSqJ1SYA2pLVq",
+      "role": "supplier"
+    },
+    {
+      "id": "usr_0188c118",
+      "name": "Tejaswini Lande",
+      "email": "tejaswinilande075@gmail.com",
+      "passwordHash": "$2b$10$dVeZgp74pTnZigdtcWs9cuF/vbKktKs38GQW.NVWGtVGgGRnpugVC",
+      "role": "farmer"
     }
   ],
   "farms": [
@@ -114,7 +128,7 @@
       "crop": "Wheat",
       "from": "Sunrise Fields",
       "to": "Nashik Warehouse",
-      "status": "In Transit",
+      "status": "Delivered",
       "eta": "2026-04-12T15:00:00Z",
       "coordinates": [
         19.9975,
@@ -151,16 +165,44 @@
       "weight": "5 tons",
       "distance": "120 km",
       "createdAt": "2026-04-21T09:47:50.701Z"
+    },
+    {
+      "id": "shp_36282164",
+      "crop": "corn",
+      "from": "pune",
+      "to": "nagpur",
+      "status": "Scheduled",
+      "eta": "2026-04-30T16:16",
+      "coordinates": [
+        0,
+        0
+      ],
+      "vehicleId": "MH15AX9084",
+      "farmerName": "Juily",
+      "weight": "5 tons",
+      "distance": "120 km",
+      "createdAt": "2026-04-30T10:46:54.269Z"
+    },
+    {
+      "id": "shp_9b77db0e",
+      "crop": "corn",
+      "from": "pune",
+      "to": "mumbai",
+      "status": "Delayed",
+      "eta": "2026-05-09T11:50",
+      "coordinates": [
+        0,
+        0
+      ],
+      "vehicleId": "MH12CN4284",
+      "farmerName": "JUILY",
+      "weight": "5 tons",
+      "distance": "120 km",
+      "createdAt": "2026-05-09T06:20:40.362Z",
+      "updatedAt": "2026-05-09T06:20:40.362Z"
     }
   ],
   "inventory": [
-    {
-      "id": "inv_001",
-      "crop": "Wheat",
-      "quantityTons": 12.5,
-      "warehouse": "Nashik Warehouse",
-      "quality": "A"
-    },
     {
       "id": "inv_002",
       "crop": "Tomato",
@@ -291,6 +333,195 @@
       "refreshTokenId": "1019c0cb-4096-48fc-9c96-f97049f26acf",
       "createdAt": "2026-04-21T11:52:32.548Z",
       "lastRefreshedAt": "2026-04-21T11:52:32.548Z"
+    },
+    {
+      "id": "399cd480-f86a-44d2-ab5e-242c1859e24a",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "582077df-27f6-4c01-8333-31d31ba8dff4",
+      "createdAt": "2026-04-30T08:59:36.019Z",
+      "lastRefreshedAt": "2026-04-30T09:54:01.928Z"
+    },
+    {
+      "id": "50702dc0-3e89-43ed-8e2f-b7ab067a2653",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "05820739-3d0d-4d61-ac4b-4c3cd58c0131",
+      "createdAt": "2026-04-30T10:00:59.253Z",
+      "lastRefreshedAt": "2026-04-30T10:47:51.328Z"
+    },
+    {
+      "id": "834c1622-1a7f-4886-b985-09b0b4a95d3f",
+      "userId": "usr_farmer",
+      "refreshTokenId": "1cfa91af-6b14-44dc-aaba-9cf5357402f1",
+      "createdAt": "2026-04-30T10:10:05.469Z",
+      "lastRefreshedAt": "2026-04-30T10:10:05.469Z"
+    },
+    {
+      "id": "42f54cc3-2536-4d8b-a14e-484325257423",
+      "userId": "usr_farmer",
+      "refreshTokenId": "7bfacccc-0889-4c8a-839c-21ce8880a7a0",
+      "createdAt": "2026-04-30T10:10:40.994Z",
+      "lastRefreshedAt": "2026-04-30T10:10:40.994Z"
+    },
+    {
+      "id": "f4816b82-0569-4ddc-8dcc-9107ed2b6d8b",
+      "userId": "usr_farmer",
+      "refreshTokenId": "ba3a5384-9450-463f-94e2-cc040eafe180",
+      "createdAt": "2026-04-30T10:10:43.461Z",
+      "lastRefreshedAt": "2026-04-30T10:10:43.461Z"
+    },
+    {
+      "id": "18df216a-ae15-4004-8a0a-7ddf7796d0b7",
+      "userId": "usr_farmer",
+      "refreshTokenId": "a19d7b38-8f3a-4ddf-a0e1-df7971eea62b",
+      "createdAt": "2026-04-30T10:17:00.557Z",
+      "lastRefreshedAt": "2026-04-30T10:17:00.557Z"
+    },
+    {
+      "id": "084de369-e05c-4aab-9d0a-c9e3cf3f9ecf",
+      "userId": "usr_farmer",
+      "refreshTokenId": "a72ce530-7c4f-47b0-8d11-b962ed016801",
+      "createdAt": "2026-04-30T10:19:48.890Z",
+      "lastRefreshedAt": "2026-04-30T10:19:48.890Z"
+    },
+    {
+      "id": "17a98707-4a4b-4674-84cc-a9e8952d261a",
+      "userId": "usr_farmer",
+      "refreshTokenId": "c93b033c-4be4-4348-a716-90c27df157d0",
+      "createdAt": "2026-04-30T10:27:36.975Z",
+      "lastRefreshedAt": "2026-04-30T10:27:36.975Z"
+    },
+    {
+      "id": "321af131-f090-43cd-9cb9-c6715d1fa658",
+      "userId": "usr_farmer",
+      "refreshTokenId": "357e8c49-625e-4dac-af81-2a768af0add4",
+      "createdAt": "2026-04-30T10:29:53.721Z",
+      "lastRefreshedAt": "2026-04-30T10:29:53.721Z"
+    },
+    {
+      "id": "880a1742-7f52-4035-b738-90a7081fb96f",
+      "userId": "usr_farmer",
+      "refreshTokenId": "250bf57c-fb85-4380-b1c8-294379b957de",
+      "createdAt": "2026-04-30T10:32:53.393Z",
+      "lastRefreshedAt": "2026-04-30T10:32:53.393Z"
+    },
+    {
+      "id": "b5981eac-c17e-425f-a133-d75e44cdd32e",
+      "userId": "usr_farmer",
+      "refreshTokenId": "a4bb5acb-d72b-454e-be69-e25c8a3c548c",
+      "createdAt": "2026-04-30T10:33:40.308Z",
+      "lastRefreshedAt": "2026-04-30T10:33:40.308Z"
+    },
+    {
+      "id": "92b84ce3-fbae-4415-b1e5-4d4afd3b1a2a",
+      "userId": "usr_farmer",
+      "refreshTokenId": "3f192cd6-6617-4f22-a260-680b6738f524",
+      "createdAt": "2026-04-30T10:34:16.829Z",
+      "lastRefreshedAt": "2026-04-30T10:34:16.829Z"
+    },
+    {
+      "id": "b28a50ff-3628-42ce-b623-4a30a9125614",
+      "userId": "usr_farmer",
+      "refreshTokenId": "855b4458-2f08-4652-ac72-06b25fa0fb04",
+      "createdAt": "2026-04-30T10:35:22.870Z",
+      "lastRefreshedAt": "2026-04-30T10:35:22.870Z"
+    },
+    {
+      "id": "d917b490-42a3-479d-a9c5-3772ab74921c",
+      "userId": "usr_farmer",
+      "refreshTokenId": "b2762303-be6e-4408-aac2-f0f24f0135c2",
+      "createdAt": "2026-04-30T10:36:37.418Z",
+      "lastRefreshedAt": "2026-04-30T10:36:37.418Z"
+    },
+    {
+      "id": "328d6b10-09bd-44dc-81ee-1895def67f6d",
+      "userId": "usr_farmer",
+      "refreshTokenId": "e35d9ec0-00b1-4c01-a4b0-9e25c8996d53",
+      "createdAt": "2026-04-30T10:42:01.476Z",
+      "lastRefreshedAt": "2026-04-30T10:42:01.476Z"
+    },
+    {
+      "id": "6f8e63cb-a8fe-495a-9165-3dcfe54f7be4",
+      "userId": "usr_farmer",
+      "refreshTokenId": "108a196b-3ce0-4e91-92d8-57baec9f2d68",
+      "createdAt": "2026-04-30T10:42:19.005Z",
+      "lastRefreshedAt": "2026-04-30T10:42:19.005Z"
+    },
+    {
+      "id": "f9ed6bde-2346-41f8-a815-36da0a3d9ee8",
+      "userId": "usr_farmer",
+      "refreshTokenId": "45a11d45-7470-4efb-8d5c-00e0162b53d4",
+      "createdAt": "2026-05-08T17:56:53.727Z",
+      "lastRefreshedAt": "2026-05-08T17:56:53.727Z"
+    },
+    {
+      "id": "0ff2c41e-30f3-4f4e-9e99-a17d452c4f3d",
+      "userId": "usr_farmer",
+      "refreshTokenId": "26b33da7-b3fe-4387-b6af-cfbb7748f198",
+      "createdAt": "2026-05-08T17:57:46.765Z",
+      "lastRefreshedAt": "2026-05-08T17:57:46.765Z"
+    },
+    {
+      "id": "239383f8-63f3-4eb7-8761-903e38dcc370",
+      "userId": "usr_farmer",
+      "refreshTokenId": "838eac35-69b6-420d-8315-477a0606752b",
+      "createdAt": "2026-05-08T18:03:17.241Z",
+      "lastRefreshedAt": "2026-05-08T18:03:17.241Z"
+    },
+    {
+      "id": "4a858792-7878-47a7-a221-b39708efb38b",
+      "userId": "usr_farmer",
+      "refreshTokenId": "6d4263a1-ec0b-4795-ad6e-a089a372bd8d",
+      "createdAt": "2026-05-08T18:26:04.110Z",
+      "lastRefreshedAt": "2026-05-08T18:26:04.110Z"
+    },
+    {
+      "id": "e23dcf41-b9de-4021-b38e-1fa11975bc17",
+      "userId": "usr_farmer",
+      "refreshTokenId": "ce89a660-60a6-4254-b073-7edaffa641f6",
+      "createdAt": "2026-05-08T18:39:44.106Z",
+      "lastRefreshedAt": "2026-05-08T18:39:44.106Z"
+    },
+    {
+      "id": "02b19d3e-82e1-4910-9ab8-8e37d955af58",
+      "userId": "usr_farmer",
+      "refreshTokenId": "9a229267-b868-4e6d-a921-425f60c1210a",
+      "createdAt": "2026-05-08T18:45:25.862Z",
+      "lastRefreshedAt": "2026-05-08T18:45:25.862Z"
+    },
+    {
+      "id": "d1de9fbc-1e6a-47ec-9689-fafa72b08901",
+      "userId": "usr_farmer",
+      "refreshTokenId": "a5a6bc4a-b5a4-42e3-9ba8-cab7ddfd4e83",
+      "createdAt": "2026-05-08T18:51:18.190Z",
+      "lastRefreshedAt": "2026-05-08T18:51:18.190Z"
+    },
+    {
+      "id": "acdad534-f595-4fe1-b038-fbec0673b03a",
+      "userId": "usr_farmer",
+      "refreshTokenId": "9b2ee4ef-254b-4b42-8307-3ef4fadc7832",
+      "createdAt": "2026-05-08T18:53:04.015Z",
+      "lastRefreshedAt": "2026-05-08T18:53:04.015Z"
+    },
+    {
+      "id": "fdc40520-4a47-401a-8b93-72edd385ab8a",
+      "userId": "usr_farmer",
+      "refreshTokenId": "1bf1c715-62b8-41dd-a96a-28153085d835",
+      "createdAt": "2026-05-08T18:58:19.229Z",
+      "lastRefreshedAt": "2026-05-08T18:58:19.229Z"
+    },
+    {
+      "id": "2e763ca6-32ab-44bd-a814-7175a5731342",
+      "userId": "usr_farmer",
+      "refreshTokenId": "644b6d79-d499-4c01-98a3-ed9070a974a9",
+      "createdAt": "2026-05-08T19:02:13.745Z",
+      "lastRefreshedAt": "2026-05-08T19:02:13.745Z"
+    },
+    {
+      "id": "0c9ba1df-3a3a-4a2d-8c3b-737bf9d2a8a4",
+      "userId": "usr_1ab71586",
+      "refreshTokenId": "dab96a9f-d545-4665-9b7b-2bb86e8797f0",
+      "createdAt": "2026-05-09T06:18:14.346Z",
+      "lastRefreshedAt": "2026-05-09T20:13:50.988Z"
     }
   ]
 }

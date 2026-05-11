@@ -11,7 +11,7 @@ export const addInventoryItem = (payload) => {
     crop: payload.crop.trim(),
     quantityTons: Number(payload.quantityTons),
     warehouse: payload.warehouse.trim(),
-    quality: payload.quality,
+    quality: payload.quality.trim(),
     updatedAt: new Date().toISOString()
   };
 
@@ -30,7 +30,9 @@ export const updateInventoryItem = (itemId, payload) => {
       item.id === itemId
         ? {
             ...item,
-            ...payload,
+            crop: payload.crop !== undefined ? String(payload.crop).trim() : item.crop,
+            warehouse: payload.warehouse !== undefined ? String(payload.warehouse).trim() : item.warehouse,
+            quality: payload.quality !== undefined ? String(payload.quality).trim() : item.quality,
             quantityTons:
               payload.quantityTons !== undefined ? Number(payload.quantityTons) : item.quantityTons,
             updatedAt: new Date().toISOString()

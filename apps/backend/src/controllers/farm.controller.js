@@ -1,4 +1,4 @@
-import { getAnalytics, getFarmsForUser, getLiveMapData, getSoilHealthForFarm, createFarm, deleteFarm } from '../services/farm.service.js';
+import { getAnalytics, getFarmsForUser, getLiveMapData, getSoilHealthForFarm, createFarm, updateFarm, deleteFarm } from '../services/farm.service.js';
 
 export const listFarms = (req, res) => {
   res.json({ farms: getFarmsForUser(req.user) });
@@ -8,6 +8,15 @@ export const addFarm = (req, res, next) => {
   try {
     const farm = createFarm(req.user, req.body);
     res.status(201).json({ farm });
+  } catch (error) {
+    next(error);
+  }
+};
+
+export const patchFarm = (req, res, next) => {
+  try {
+    const farm = updateFarm(req.user, req.params.farmId, req.body);
+    res.json({ farm });
   } catch (error) {
     next(error);
   }

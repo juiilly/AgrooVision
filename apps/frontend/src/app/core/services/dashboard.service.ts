@@ -31,6 +31,10 @@ export class DashboardService {
     return this.http.post(`${API_BASE_URL}/farms`, payload);
   }
 
+  updateFarm(farmId: string, payload: any): Observable<any> {
+    return this.http.patch(`${API_BASE_URL}/farms/${farmId}`, payload);
+  }
+
   deleteFarm(farmId: string): Observable<any> {
     return this.http.delete(`${API_BASE_URL}/farms/${farmId}`);
   }

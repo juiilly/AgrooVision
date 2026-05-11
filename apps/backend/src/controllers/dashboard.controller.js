@@ -7,15 +7,21 @@ export const getDashboard = async (req, res, next) => {
   try {
     const farms = getFarmsForUser(req.user);
     const primaryFarm = farms[0];
-    const weather = primaryFarm
-      ? await getWeatherSummary(primaryFarm.location.lat, primaryFarm.location.lng, primaryFarm.name)
-      : null;
-    const market = await getMarketOverview();
+
+    const [weatherResult, marketResult] = await Promise.allSettled([
+      primaryFarm
+        ? getWeatherSummary(primaryFarm.location.lat, primaryFarm.location.lng, primaryFarm.name)
+        : Promise.resolve(null),
+      getMarketOverview()
+    ]);
+
+    const weather = weatherResult.status === 'fulfilled' ? weatherResult.value : null;
+    const market = marketResult.status === 'fulfilled' ? marketResult.value : null;
     const soil = primaryFarm ? getSoilHealthForFarm(primaryFarm.id) : null;
 
     const alerts = [
       ...(weather?.alerts || []),
-      ...market.forecast
+      ...(market?.forecast || [])
         .filter((item) => item.delta < 0)
         .map((item) => ({
           type: 'market',
@@ -33,6 +39,26 @@ export const getDashboard = async (req, res, next) => {
         }))
     ];
 
+    if (marketResult.status === 'rejected') {
+      alerts.unshift({
+        type: 'market',
+        severity: 'medium',
+        title: 'Live mandi feed temporarily unavailable',
+        description:
+          'Weather, farm, inventory, and shipment data are still live. Market prices will reappear when the provider responds again.'
+      });
+    }
+
+    if (weatherResult.status === 'rejected') {
+      alerts.unshift({
+        type: 'weather',
+        severity: 'medium',
+        title: 'Live weather refresh delayed',
+        description:
+          'The dashboard could not refresh the farm weather feed right now. Try again shortly for the latest forecast.'
+      });
+    }
+
     res.json({
       weather,
       market,
@@ -48,6 +74,10 @@ export const getDashboard = async (req, res, next) => {
         { label: 'Track Shipment', route: '/supply-chain' },
         { label: 'Review Market', route: '/market' }
       ],
+      integrations: {
+        weatherLive: weatherResult.status === 'fulfilled',
+        marketLive: marketResult.status === 'fulfilled'
+      },
       lastUpdated: new Date().toISOString()
     });
   } catch (error) {
